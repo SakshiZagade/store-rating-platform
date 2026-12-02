@@ -77,6 +77,28 @@ store-rating-platform/
         ├── pages/                 # Login, Signup, StoreList, OwnerDashboard, admin pages
         └── utils/                 # validators and helpers
 ```
+## Environment Variables
+ 
+**backend/.env**
+ 
+| Variable        | Description                                  | Example                  |
+| --------------- | -------------------------------------------- | ------------------------ |
+| `PORT`          | API port                                     | `5000`                   |
+| `DB_HOST`       | PostgreSQL host                              | `localhost`              |
+| `DB_PORT`       | PostgreSQL port                              | `5432`                   |
+| `DB_USER`       | PostgreSQL user                              | `postgres`               |
+| `DB_PASSWORD`   | PostgreSQL password                          | `your_password`          |
+| `DB_NAME`       | Database name                                | `store_rating`           |
+| `JWT_SECRET`    | Secret used to sign tokens                   | any long random string   |
+| `JWT_EXPIRES_IN`| Token lifetime                               | `1d`                     |
+| `CLIENT_URL`    | Frontend origin allowed by CORS              | `http://localhost:5173`  |
+ 
+**frontend/.env**
+ 
+| Variable       | Description      | Example                     |
+| -------------- | ---------------- | --------------------------- |
+| `VITE_API_URL` | Backend API URL  | `http://localhost:5000/api` |
+ 
 
 ## Database Design
 
